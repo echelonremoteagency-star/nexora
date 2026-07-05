@@ -1,0 +1,6 @@
+{
+  "name": "Nexora",
+  "description": "An easy-to-use cryptocurrency portfolio tracker featuring transaction date/time recording, helpful partner rewards, and simplified learning lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
